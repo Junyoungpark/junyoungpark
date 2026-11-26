@@ -1,19 +1,15 @@
-### Modeling and decision-making on networked systems via GNN and RL 👋
+# Junyoung Park
 
+Staff AI Researcher at Qualcomm AI Research.
 
-![Junyoung's GitHub stats](https://github-readme-stats.vercel.app/api?username=Junyoungpark&show_icons=true&theme=dracula)
+I work on efficient LLM inference, focusing on KV cache management, speculative decoding, and long-context serving. My earlier research explores graph neural networks and reinforcement learning for combinatorial optimization.
 
-<!--
-**Junyoungpark/junyoungpark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Selected Research
 
-Here are some ideas to get you started:
+- **QuoKA** — Query-oriented KV selection for efficient LLM prefill · ICLR 2026
+- **KeyDiff** — KV cache eviction for long-context LLM inference · NeurIPS 2025
+- **RL4CO** — A reinforcement learning library for combinatorial optimization · KDD 2025
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Links
+
+[Website & Publications](https://junyoungpark.github.io/) · [Convergent Graph Solvers](https://github.com/Junyoungpark/CGS)
