@@ -12,4 +12,4 @@ I work on efficient LLM inference, focusing on KV cache management, speculative 
 
 ### Links
 
-[Website & Publications](https://junyoungpark.github.io/) · [Convergent Graph Solvers](https://github.com/Junyoungpark/CGS)
+[Website & Publications](https://junyoungpark.github.io/)
